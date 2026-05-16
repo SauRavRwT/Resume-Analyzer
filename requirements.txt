@@ -1,4 +1,7 @@
 streamlit
 PyPDF2
+reportlab
 google-genai
 python-dotenv
+markdown
+xhtml2pdf

@@ -1,5 +1,10 @@
 # virtual environment
 venv
+.venv
+
+# Python cache files
+__pycache__
+*.pyc
 
 # environment variables
 .env
